@@ -1,0 +1,19 @@
+# EmbedAudit Configuration File
+# CLI flags always override these settings
+
+model: sentence-transformers/all-MiniLM-L6-v2
+batch_size: 64
+device: auto
+reducer: umap
+pca_dims: 50
+random_seed: 42
+cluster_method: hdbscan
+outlier_std: 2.0
+boundary_ratio: 0.85
+collapse_threshold: 0.92
+checks: A,B,C,D,E
+severity: medium
+output_dir: ./embedaudit_output
+report_format: both
+plots: all
+interactive: false
